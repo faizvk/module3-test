@@ -16,6 +16,20 @@ h2 {
   padding: 0px 5px 0px;
   margin: 0px;
 }
+.potrait {
+  padding: 0px 30px;
+}
+.div-potrait {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.circles {
+  background-color: #342415;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+}
 .border {
   position: relative;
   border-top: 3px solid black;
@@ -376,10 +390,25 @@ nav p {
     margin-top: 10px;
     padding: 0 15px;
   }
+  .potrait {
+    padding: 0px 15px;
+  }
+  .div-potrait {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+  }
+  .circles {
+    background-color: #342415;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+  }
   .div-main22 {
     flex-direction: row;
     width: 100%;
-    height: 540px;
+    height: 520px;
     margin: 0 0 10px 0;
   }
   .div-main221,
@@ -388,7 +417,7 @@ nav p {
     flex: 1;
     height: 100%;
     margin: 0 5px;
-    padding: 15px;
+
     box-sizing: border-box;
   }
   .div-main221 .div-start,
@@ -399,6 +428,7 @@ nav p {
   }
   .div-main22img {
     padding: 10px 5px;
+    margin-bottom: 20px;
   }
   .div-main22img img {
     width: 100%;
@@ -408,10 +438,11 @@ nav p {
   }
   .div-main2221 {
     padding: 0 5px;
+    margin-bottom: 30px;
   }
   .div-main2221 img {
-    width: 50px;
-    height: 50px;
+    width: 70px;
+    height: 70px;
   }
   .div-main221 > div,
   .div-main222 > div {
@@ -425,6 +456,17 @@ nav p {
   .div-main222 p {
     font-size: 12px;
     line-height: 1.3;
+  }
+  .border {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  .div-painting h1 {
+    margin-bottom: 35px;
+  }
+  .div-painting p {
+    margin-bottom: 35px;
   }
 }
 @media (max-width: 480px) {
@@ -487,6 +529,7 @@ nav p {
     height: 240px;
     border-radius: 30px;
     margin: auto;
+    margin-top: 30px;
   }
   .div-slicing1 p[style*="width: 300px"] {
     width: 100%;
@@ -495,7 +538,7 @@ nav p {
   }
   .div-slicing .div-start {
     height: 50px;
-    margin-top: 10px;
+    margin-top: 30px;
     padding: 0 15px;
   }
   .div-main22 {
@@ -512,10 +555,10 @@ nav p {
     box-sizing: border-box;
   }
   .div-main221 {
-    height: 70%;
+    height: 540px;
   }
   .div-main222 {
-    height: 30%;
+    height: 25%;
   }
   .div-main221 .div-start,
   .div-main222 .div-start {
@@ -523,20 +566,26 @@ nav p {
     margin-top: 10px;
     padding: 0 15px;
   }
-  .div-main22img {
-    padding: 10px 5px;
-  }
+
   .div-main22img img {
-    width: 100%;
-    height: 250px;
+    width: 440px;
+    height: 230px;
     border-radius: 18px;
-    object-fit: cover;
   }
   .div-main2221 {
     padding: 0 5px;
+    margin-bottom: 30px;
   }
   .div-main2221 img {
     width: 50px;
     height: 50px;
+  }
+  .div-painting h1 {
+    margin-bottom: 35px;
+  }
+  .border {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
   }
 }
